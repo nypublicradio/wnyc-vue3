@@ -88,7 +88,10 @@ const getLivestreams = async (slug?: string | null) => {
                 const currentEpisodeSelection = getCurrentEpisodeSelectionFromSchedule(scheduleRes.data)
                 const currentEpisode = currentEpisodeSelection?.episode
 
-                if (!currentEpisode) {
+                // Out-of-date schedule: nothing airing now or coming up, so hide the station
+                const hasCurrentOrUpcoming = scheduleRes.data.some((e: any) => new Date(e.attributes.end).getTime() > Date.now())
+
+                if (!currentEpisode || !hasCurrentOrUpcoming) {
                     return null
                 }
 
