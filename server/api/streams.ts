@@ -50,7 +50,7 @@ const STATION_METADATA = {
         name: 'WQXR Holiday Channel',
         audio: 'https://stream.wqxr.org/qxr-special',
         hls: 'https://hls-live.wnyc.org/qxr-special-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wqxr_1_1.png',
+        imageLogo: 'https://assets.webstream.wnyc.org/wqxr-holiday-channel.png',
     },
 }
 
