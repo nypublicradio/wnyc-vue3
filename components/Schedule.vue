@@ -79,9 +79,9 @@ const getAllScheduleData = async () => {
   }
 
   // Filter out the holiday channel for now since there is no schedule data
-  allCurrentStations.value = allCurrentStations.value.filter(
-    (station) => station.slug !== "wqxr-holiday-channel-on-wnyc"
-  )
+  // allCurrentStations.value = allCurrentStations.value.filter(
+  //   (station) => station.slug !== "wqxr-holiday-channel-on-wnyc"
+  // )
 
   allLiveScheduleData.value = []
 
