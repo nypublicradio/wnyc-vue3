@@ -1,7 +1,241 @@
 {
   "episodes": [
     {
-      "id": "d944a97b-ef64-4b3e-995b-f05538e708f9_20261130",
+      "id": "ce8fe20f-dcd6-4e0e-b9c8-89e34e4cea01_20261121",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-21T05:00:00.000Z",
+      "endTime": "2026-11-22T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "078ccdf4-3ab5-40ae-b468-6d112f8d3be4_20261122",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-22T05:00:00.000Z",
+      "endTime": "2026-11-23T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "7175e712-eb75-408c-8122-cc82bef9f444_20261123",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-23T05:00:00.000Z",
+      "endTime": "2026-11-24T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "0e141853-a22d-4c7d-b44a-0d15f6b988a4_20261124",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-24T05:00:00.000Z",
+      "endTime": "2026-11-25T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "91c5204c-8595-45e2-be01-04d0436d9705_20261125",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-25T05:00:00.000Z",
+      "endTime": "2026-11-26T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "000332cb-8953-486e-8844-058196ce66bf_20261126",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-26T05:00:00.000Z",
+      "endTime": "2026-11-27T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "07f1d1d4-4124-4859-8e35-e969513db20b_20261127",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-27T05:00:00.000Z",
+      "endTime": "2026-11-28T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "539418f8-6024-4d98-8395-c966ed33869e_20261128",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-28T05:00:00.000Z",
+      "endTime": "2026-11-29T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "d988523d-2da2-4093-8090-6bc7a2ad9a34_20261129",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-11-29T05:00:00.000Z",
+      "endTime": "2026-11-30T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "7338efbb-3ef3-47c8-9a70-d4d397dfa083_20261130",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -11,19 +245,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -33,7 +261,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "6beb06a0-0a42-4367-a032-b77609475197_20261201",
+      "id": "77eb9693-7dbd-4ebe-96b2-c601afef8798_20261201",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -43,19 +271,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -65,7 +287,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "05ae1771-c8a6-46df-ae39-7684da7d5601_20261202",
+      "id": "dacbf80c-e070-44c1-80b0-de7a0a6dfe9f_20261202",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -75,19 +297,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -97,7 +313,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "26b32696-9895-4e2c-ac8d-d5dba428d880_20261203",
+      "id": "f2650d4b-49e8-4d5a-9d0c-64a92d1ad93f_20261203",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -107,19 +323,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -129,7 +339,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "aaff7932-085e-466a-9a46-8a1976f1d551_20261204",
+      "id": "24f0d368-f0db-4d40-83ab-cb96b5c4e5f3_20261204",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -139,19 +349,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -161,7 +365,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "ced07c6d-aef0-4d68-8e0a-ba2a2178fd02_20261205",
+      "id": "45b0105e-82b8-48e2-8cfd-0795f8aef18a_20261205",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -171,19 +375,13 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -193,7 +391,7 @@
       "temporaryChanges": false
     },
     {
-      "id": "80bf6829-59b5-422a-a83a-50089848de01_20261206",
+      "id": "13376240-614f-4b16-a7a7-0a261b89ef06_20261206",
       "description": "Holiday music all day and all night.",
       "name": "WQXR Holiday Channel",
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
@@ -203,19 +401,793 @@
       "duration": "23:59:00",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "704f1bff-e360-4961-bb14-58cf37c18cc1_20261207",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-07T05:00:00.000Z",
+      "endTime": "2026-12-08T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "2a654276-e198-4412-8524-9427ea4575d6_20261208",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-08T05:00:00.000Z",
+      "endTime": "2026-12-09T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "fa200afb-84ad-4f79-9be1-8cb414ab8d05_20261209",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-09T05:00:00.000Z",
+      "endTime": "2026-12-10T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "3a9dea9e-c27f-4a50-87a9-f5663d5680dc_20261210",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-10T05:00:00.000Z",
+      "endTime": "2026-12-11T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "49924553-08e6-400a-af4d-b0c7c853c75f_20261211",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-11T05:00:00.000Z",
+      "endTime": "2026-12-12T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "fd14664a-e4c5-4e67-ac56-5e175d52dae4_20261212",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-12T05:00:00.000Z",
+      "endTime": "2026-12-13T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "5136302a-b1c3-4254-8375-435ac464bcfd_20261213",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-13T05:00:00.000Z",
+      "endTime": "2026-12-14T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "bfa7b938-f4a1-4f7e-99bb-86fd14b7d523_20261214",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-14T05:00:00.000Z",
+      "endTime": "2026-12-15T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "7eb752e9-22da-47a4-b07f-152d52bd0eaf_20261215",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-15T05:00:00.000Z",
+      "endTime": "2026-12-16T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "32e1f089-38b6-4d96-9f11-e4370ae04bb4_20261216",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-16T05:00:00.000Z",
+      "endTime": "2026-12-17T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "198880e5-1335-4a1f-9e02-0cd178aad0a4_20261217",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-17T05:00:00.000Z",
+      "endTime": "2026-12-18T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "306bd883-019c-44b1-92ea-3a59c7675403_20261218",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-18T05:00:00.000Z",
+      "endTime": "2026-12-19T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "8b9e29ea-a99b-41a4-9faf-fa668ca2c332_20261219",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-19T05:00:00.000Z",
+      "endTime": "2026-12-20T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "3fda5ea6-6775-475f-9030-14c0292777ac_20261220",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-20T05:00:00.000Z",
+      "endTime": "2026-12-21T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "61734236-2c88-4c02-8561-25cacf341b1b_20261221",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-21T05:00:00.000Z",
+      "endTime": "2026-12-22T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "73000315-83a6-4dfb-a3b5-fd03513d7ba1_20261222",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-22T05:00:00.000Z",
+      "endTime": "2026-12-23T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "9e945897-f587-419c-b8f7-1e496fc416a8_20261223",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-23T05:00:00.000Z",
+      "endTime": "2026-12-24T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "f96dd2fc-2d0e-4f90-84e3-191c2e1452b8_20261224",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-24T05:00:00.000Z",
+      "endTime": "2026-12-25T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "f4202d34-7dc5-4de1-9fe1-740e72359140_20261225",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-25T05:00:00.000Z",
+      "endTime": "2026-12-26T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "f7968dcc-fc9a-4d0c-bd19-554420685fe4_20261226",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-26T05:00:00.000Z",
+      "endTime": "2026-12-27T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "7ed9737d-fec6-4bc2-8a7d-f90a58b15d7c_20261227",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-27T05:00:00.000Z",
+      "endTime": "2026-12-28T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "2febbe4c-e8a5-44e7-9e6d-648c120f4d0a_20261228",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-28T05:00:00.000Z",
+      "endTime": "2026-12-29T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "07edcc6a-a9d4-4779-b276-defa01e4fb38_20261229",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-29T05:00:00.000Z",
+      "endTime": "2026-12-30T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "43148d3c-12c5-4fda-ba17-2aa66e1ec507_20261230",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-30T05:00:00.000Z",
+      "endTime": "2026-12-31T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "11e3f154-62d7-402a-9293-935e5b6cb394_20261231",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2026-12-31T05:00:00.000Z",
+      "endTime": "2027-01-01T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "6046c678-a779-4ca6-9bab-0a859f0916ed_20270101",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2027-01-01T05:00:00.000Z",
+      "endTime": "2027-01-02T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "7cef8c9a-645a-4849-98b3-65bf7c016a35_20270102",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2027-01-02T05:00:00.000Z",
+      "endTime": "2027-01-03T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "d0b71fc1-736b-4d7e-9346-925ec94f61ce_20270103",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2027-01-03T05:00:00.000Z",
+      "endTime": "2027-01-04T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "296f80ac-b426-41bd-8562-13108ef38ae6_20270104",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2027-01-04T05:00:00.000Z",
+      "endTime": "2027-01-05T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "largesquareimage",
+          "width": 1280,
+          "height": 1280
+        }
+      ],
+      "presenterIds": [],
+      "temporaryChanges": false
+    },
+    {
+      "id": "84cfcdc7-2c41-435f-a1cd-53d9e2f51f8a_20270105",
+      "description": "Holiday music all day and all night.",
+      "name": "WQXR Holiday Channel",
+      "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
+      "showId": "02a451cb-7b2a-4efa-a855-48609ee810e7",
+      "startTime": "2027-01-05T05:00:00.000Z",
+      "endTime": "2027-01-06T04:59:00.000Z",
+      "duration": "23:59:00",
+      "images": [
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
+          "type": "imagepath",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
@@ -233,19 +1205,13 @@
       "longDescription": "Celebrate the season with the WQXR Holiday Channel: 24 hours of classical holiday favorites, from carols and choral classics to Nutcracker highlights and festive music from around the world.",
       "images": [
         {
-          "url": "",
-          "type": "largerectangleimage",
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "imagepath",
           "width": 600,
           "height": 600
         },
         {
-          "url": "",
+          "url": "https://assets.webstream.wnyc.org/wqxr-holiday-channel.png",
           "type": "largesquareimage",
           "width": 1280,
           "height": 1280
