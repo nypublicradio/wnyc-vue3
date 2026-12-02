@@ -336,8 +336,8 @@ onMounted(() => {
           :object-fit="block.value.imageFit === 'fill' ? 'cover' : 'contain'"
           :ratio="
             block.value.imageFit === 'fill'
-              ? [block.value.image.width ?? 16, block.value.image.height ?? 9]
-              : [16, 9]
+              ? [block.value.image.width ?? 3, block.value.image.height ?? 2]
+              : [3, 2]
           "
           :size="{
             xxs: [317],

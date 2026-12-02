@@ -100,7 +100,7 @@ if (socialImage || image) {
       <EpisodeTemplate
         :pending="status !== 'success'"
         :episodeData="storyData"
-        :nodesPerAd="storyData?.cmsSource === cmsSources.WAGTAIL ? 3 : 6"
+        :nodesPerAd="6"
       >
         <template #end-of-content>
           <AntiFraudMessage />
