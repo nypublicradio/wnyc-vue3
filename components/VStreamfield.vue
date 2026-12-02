@@ -137,7 +137,8 @@ const getCuratedListComponentProps = (
 // Top-level elements each streamfield block renders: paragraph/code blocks count their elements,
 // every other block counts as 1. Only needed for article bodies (donation banner) and ads.
 const blockSizes = computed(() => {
-  if (!props.streamfieldBlocks || (!props.article && !props.nodesPerAd)) return []
+  if (!props.streamfieldBlocks || (!props.article && !props.nodesPerAd))
+    return []
   return props.streamfieldBlocks.map((block) => {
     const html =
       block.type === "paragraph"
@@ -164,7 +165,10 @@ const adAfterBlock = computed(() => {
     const before = count
     count += size
     // the count passed a multiple of n inside this block, and more of the article follows
-    return Math.floor(count / n) > Math.floor(before / n) && count < blocksTotal.value
+    return (
+      Math.floor(count / n) > Math.floor(before / n) &&
+      count < blocksTotal.value
+    )
   })
 })
 
@@ -348,6 +352,7 @@ onMounted(() => {
         (props.article: home/show/series pages pass streamfieldBlocks without an article) -->
         <streamfield-donation
           v-if="index === donationAfterBlock"
+          :key="`donation-${index}`"
           @onClick="
             trackClickEvent(
               `story page id ${props.article.id}`,
