@@ -39,16 +39,6 @@ const props = defineProps({
     type: Number,
     default: null,
   },
-  // elements in earlier streamfield blocks, so ad spacing continues across blocks
-  nodeOffset: {
-    type: Number,
-    default: 0,
-  },
-  // elements in the whole article (unset = just this HtmlConvert), so no ad follows the article's last element
-  nodeTotal: {
-    type: Number,
-    default: undefined,
-  },
 })
 
 const reactiveHtmlContent = toRef(props, "htmlContent")
@@ -137,14 +127,7 @@ const parsedNodes = computed(() => {
 
   // render the #ad slot after every nodesPerAd top-level elements
   if (!props.nodesPerAd || !slots.ad) return renderFn
-  return () =>
-    insertEvery(
-      renderFn(),
-      props.nodesPerAd,
-      slots.ad,
-      props.nodeOffset,
-      props.nodeTotal
-    )
+  return () => insertEvery(renderFn(), props.nodesPerAd, slots.ad)
 })
 
 // Watch for changes to measure width if images are present

@@ -617,6 +617,11 @@ const getDotMenuItems = (bucketItem) => {
             v-if="props.episodeData?.body && !props.pending"
             class="mb-5"
             :article="props.episodeData"
+            :streamfieldBlocks="
+              Array.isArray(props.episodeData?.body)
+                ? props.episodeData?.body
+                : null
+            "
             :nodesPerAd="props.nodesPerAd"
           >
             <template #adBlock>

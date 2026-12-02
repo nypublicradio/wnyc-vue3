@@ -134,29 +134,32 @@ const getCuratedListComponentProps = (
   return componentProps
 }
 
-// How many elements the paragraph/code blocks before each article.body block render (offsets),
-// and in the whole article (total), so HtmlConvert keeps placing ads every nodesPerAd elements
-// across the whole article and only skips one after the article's last element.
-const nodeCounts = computed(() => {
-  if (!props.nodesPerAd || !Array.isArray(streamfield)) return null
-  let count = 0
-  const offsets = streamfield.map((block) => {
-    const offset = count
+// For each streamfield block: show the adBlock slot after it? Ads go every nodesPerAd elements, but only
+// between blocks, since paragraph/code blocks render with v-html. Paragraph/code blocks count their
+// top-level elements, every other block counts as 1. null = no nodesPerAd, so the parent decides.
+const adAfterBlock = computed(() => {
+  const n = props.nodesPerAd
+  if (!n || !props.streamfieldBlocks) return null
+  const sizes = props.streamfieldBlocks.map((block) => {
     const html =
       block.type === "paragraph"
         ? block.value
         : block.type === "code"
-        ? block.value?.code
-        : null
-    // same parser HtmlConvert renders with, so the count matches its elements
-    if (html) {
-      count += useHtmlParser(html)().filter(
-        (node) => typeof node !== "string"
-      ).length
-    }
-    return offset
+          ? block.value?.code
+          : null
+    return html
+      ? useHtmlParser(html)().filter((node) => typeof node !== "string")
+          .length
+      : 1
   })
-  return { offsets, total: count }
+  const total = sizes.reduce((sum, size) => sum + size, 0)
+  let count = 0
+  return sizes.map((size) => {
+    const before = count
+    count += size
+    // the count passed a multiple of n inside this block, and more of the article follows
+    return Math.floor(count / n) > Math.floor(before / n) && count < total
+  })
 })
 
 onMounted(() => {
@@ -194,8 +197,8 @@ onMounted(() => {
         </template>
       </HtmlConvert>
     </div>
-    <div v-else-if="streamfieldBlocks">
-      <template v-for="(block, index) in streamfieldBlocks">
+    <div v-else-if="props.streamfieldBlocks">
+      <template v-for="(block, index) in props.streamfieldBlocks">
         <!-- Streamfield Document is not ready on the back end at this time
         Keeping it here for future reference -->
         <!-- <StreamfieldDocument
@@ -322,7 +325,12 @@ onMounted(() => {
           :id="slugify(block.value.heading)"
         />
 
-        <slot name="adBlock" :block="block" :index="index" />
+        <slot
+          v-if="adAfterBlock?.[index] ?? true"
+          name="adBlock"
+          :block="block"
+          :index="index"
+        />
       </template>
     </div>
     <div v-else v-for="(block, index) in streamfield" :key="`block-${index}`">
@@ -373,14 +381,7 @@ onMounted(() => {
           v-if="block.type === 'paragraph' && block.value"
           class="streamfield-paragraph"
           :key="`paragraph-${index}`"
-          :nodesPerAd="props.nodesPerAd"
-          :nodeOffset="nodeCounts?.offsets[index]"
-          :nodeTotal="nodeCounts?.total"
-        >
-          <template #ad>
-            <slot name="adBlock" />
-          </template>
-        </HtmlConvert>
+        />
         <!-- image -->
 
         <!-- block-quote -->
@@ -403,14 +404,7 @@ onMounted(() => {
           class="streamfield-code"
           :htmlContent="block.value.code"
           :key="`code-${index}`"
-          :nodesPerAd="props.nodesPerAd"
-          :nodeOffset="nodeCounts?.offsets[index]"
-          :nodeTotal="nodeCounts?.total"
-        >
-          <template #ad>
-            <slot name="adBlock" />
-          </template>
-        </HtmlConvert>
+        />
 
         <!-- embed -->
         <HtmlConvert

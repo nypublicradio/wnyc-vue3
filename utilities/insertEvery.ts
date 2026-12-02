@@ -1,15 +1,13 @@
 // Inserts makeInsert() after every n-th element. Strings are text nodes (e.g. "\n" between <p>s) and are not counted.
-// start = elements already counted in earlier streamfield blocks, so the spacing continues across blocks.
-// total = elements in the whole article; never inserts after the last one, so it can't stack on EpisodeTemplate's bottom ad.
+// Never inserts after the last element, so it can't stack on EpisodeTemplate's bottom ad.
 export const insertEvery = <T>(
   nodes: T[],
   n: number | null,
-  makeInsert: () => T,
-  start = 0,
-  total = start + nodes.filter((node) => typeof node !== "string").length
+  makeInsert: () => T
 ): T[] => {
   if (!n || n < 1) return nodes
-  let count = start
+  const total = nodes.filter((node) => typeof node !== "string").length
+  let count = 0
   return nodes.flatMap((node) => {
     if (typeof node === "string") return [node]
     count++
