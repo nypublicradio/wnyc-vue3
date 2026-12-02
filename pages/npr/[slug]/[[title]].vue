@@ -116,10 +116,21 @@ if (image) {
       <section class="flex align-items-center">
         <Breadcrumbs :items="breadcrumbs" />
       </section>
-      <EpisodeTemplate :pending="status !== 'success'" :episodeData="storyData">
+      <EpisodeTemplate
+        :pending="status !== 'success'"
+        :episodeData="storyData"
+        :nodesPerAd="6"
+      >
         <template #bottom>
           <Divider class="mt-8 mb-5" />
           <TopStories :articles="filteredTopStories" />
+        </template>
+        <template #adBlock>
+          <story-htlAd
+            layout="rectangle"
+            slotClass="htlad-wnyc_homepage_rectangle"
+            class="my-4 flex justify-content-center"
+          />
         </template>
       </EpisodeTemplate>
 

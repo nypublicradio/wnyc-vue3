@@ -54,7 +54,7 @@ const props = defineProps({
   },
   nodesPerAd: {
     type: Number,
-    default: 6,
+    default: null,
   },
 })
 
@@ -617,7 +617,12 @@ const getDotMenuItems = (bucketItem) => {
             v-if="props.episodeData?.body && !props.pending"
             class="mb-5"
             :article="props.episodeData"
-          />
+            :nodesPerAd="props.nodesPerAd"
+          >
+            <template #adBlock>
+              <slot name="adBlock" />
+            </template>
+          </v-streamfield>
 
           <div v-else-if="props.pending" class="mb-5">
             <skeleton-text />
@@ -666,12 +671,6 @@ const getDotMenuItems = (bucketItem) => {
             :showAd="!props.show"
           />
         </div>
-        <story-htlAd
-          layout="rectangle"
-          slotClass="htlad-wnyc_leaderboard"
-          class="my-4"
-        />
-        <div class="htlad-wnyc_leaderboard"></div>
         <div class="bottom-holder">
           <slot name="bottom" />
         </div>

@@ -29,7 +29,7 @@ const sensitiveContent = useSensitiveContent()
   overflow: hidden;
   display: flex;
   justify-content: center;
-  
+
   iframe {
     max-width: 100%;
   }
@@ -51,7 +51,7 @@ const sensitiveContent = useSensitiveContent()
 }
 
 .ad-wrapper.rectangle {
-  min-width: 300px;
-  min-height: 250px;
+  width: 300px;
+  height: 250px;
 }
 </style>

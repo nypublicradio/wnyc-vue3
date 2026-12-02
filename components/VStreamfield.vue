@@ -72,11 +72,15 @@ const props = defineProps({
     type: String,
     default: "Load More",
   },
+  nodesPerAd: {
+    type: Number,
+    default: null,
+  },
 })
 
 const emit = defineEmits(["curated-list-load-more"])
 const isApp = useIsApp()
-const streamfield = props.article?.body
+const streamfield: any[] = props.article?.body
 
 const defaultLayout = "river-thin"
 const headerClasses = "mb-3"
@@ -157,7 +161,12 @@ onMounted(() => {
         v-if="props.article?.body"
         :htmlContent="props.article?.body"
         :key="`article-body-${props.article?.id || 'default'}`"
-      />
+        :nodesPerAd="props.nodesPerAd"
+      >
+        <template #ad>
+          <slot name="adBlock" />
+        </template>
+      </HtmlConvert>
     </div>
     <div v-else-if="streamfieldBlocks">
       <template v-for="(block, index) in streamfieldBlocks">
@@ -401,6 +410,14 @@ onMounted(() => {
             'donate button'
           )
         "
+      />
+      <slot
+        v-if="
+          props.nodesPerAd &&
+          (index + 1) % props.nodesPerAd === 0 &&
+          index < streamfield.length - 1
+        "
+        name="adBlock"
       />
     </div>
   </div>
