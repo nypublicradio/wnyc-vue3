@@ -22,4 +22,11 @@ describe("insertEvery", () => {
       p(1), p(2), ad(), p(3), p(4),
     ])
   })
+
+  it("continues the count from earlier blocks", () => {
+    // 4 elements came before this block, so the 6th element overall is p(6)
+    expect(insertEvery([p(5), p(6), p(7)], 6, ad, 4)).toEqual([
+      p(5), p(6), ad(), p(7),
+    ])
+  })
 })

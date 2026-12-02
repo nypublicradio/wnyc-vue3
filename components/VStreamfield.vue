@@ -3,6 +3,7 @@ import { trackClickEvent, slugify, getRouteOrLink } from "~/utilities/helpers"
 import { cmsSources } from "~/composables/globals"
 import type { StreamfieldBlock } from "../composables/types/StreamfieldBlock"
 import { useIsApp } from "~/composables/states"
+import { useHtmlParser } from "~/composables/useHtmlParser"
 // Static imports for all layout components to avoid defineAsyncComponent hydration mismatches
 import LayoutRiverThin from "~/components/layouts/river-thin.vue"
 import LayoutRiver from "~/components/layouts/river.vue"
@@ -132,6 +133,29 @@ const getCuratedListComponentProps = (
 
   return componentProps
 }
+
+// How many elements the paragraph/code blocks before each article.body block render,
+// so HtmlConvert keeps placing ads every nodesPerAd elements across the whole article.
+const nodeOffsets = computed(() => {
+  if (!props.nodesPerAd || !Array.isArray(streamfield)) return []
+  let count = 0
+  return streamfield.map((block) => {
+    const offset = count
+    const html =
+      block.type === "paragraph"
+        ? block.value
+        : block.type === "code"
+        ? block.value?.code
+        : null
+    // same parser HtmlConvert renders with, so the count matches its elements
+    if (html) {
+      count += useHtmlParser(html)().filter(
+        (node) => typeof node !== "string"
+      ).length
+    }
+    return offset
+  })
+})
 
 onMounted(() => {
   // you can't have script tags in v-html
@@ -347,7 +371,13 @@ onMounted(() => {
           v-if="block.type === 'paragraph' && block.value"
           class="streamfield-paragraph"
           :key="`paragraph-${index}`"
-        />
+          :nodesPerAd="props.nodesPerAd"
+          :nodeOffset="nodeOffsets[index]"
+        >
+          <template #ad>
+            <slot name="adBlock" />
+          </template>
+        </HtmlConvert>
         <!-- image -->
 
         <!-- block-quote -->
@@ -370,7 +400,13 @@ onMounted(() => {
           class="streamfield-code"
           :htmlContent="block.value.code"
           :key="`code-${index}`"
-        />
+          :nodesPerAd="props.nodesPerAd"
+          :nodeOffset="nodeOffsets[index]"
+        >
+          <template #ad>
+            <slot name="adBlock" />
+          </template>
+        </HtmlConvert>
 
         <!-- embed -->
         <HtmlConvert
@@ -410,14 +446,6 @@ onMounted(() => {
             'donate button'
           )
         "
-      />
-      <slot
-        v-if="
-          props.nodesPerAd &&
-          (index + 1) % props.nodesPerAd === 0 &&
-          index < streamfield.length - 1
-        "
-        name="adBlock"
       />
     </div>
   </div>

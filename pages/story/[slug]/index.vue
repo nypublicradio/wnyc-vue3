@@ -44,9 +44,9 @@ const filteredTopStories = computed(() =>
 )
 
 if (storyData.value?.redirect) {
-  await navigateTo(storyData.value.location, {
-    redirectCode: storyData.value.statusCode || 301,
-    external: /^https?:\/\//.test(storyData.value.location),
+  await navigateTo(storyData.value?.location, {
+    redirectCode: storyData.value?.statusCode || 301,
+    external: /^https?:\/\//.test(storyData.value?.location),
   })
 }
 
