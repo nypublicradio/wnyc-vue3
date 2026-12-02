@@ -134,32 +134,51 @@ const getCuratedListComponentProps = (
   return componentProps
 }
 
-// For each streamfield block: show the adBlock slot after it? Ads go every nodesPerAd elements, but only
-// between blocks, since paragraph/code blocks render with v-html. Paragraph/code blocks count their
-// top-level elements, every other block counts as 1. null = no nodesPerAd, so the parent decides.
-const adAfterBlock = computed(() => {
-  const n = props.nodesPerAd
-  if (!n || !props.streamfieldBlocks) return null
-  const sizes = props.streamfieldBlocks.map((block) => {
+// Top-level elements each streamfield block renders: paragraph/code blocks count their elements,
+// every other block counts as 1. Only needed for article bodies (donation banner) and ads.
+const blockSizes = computed(() => {
+  if (!props.streamfieldBlocks || (!props.article && !props.nodesPerAd)) return []
+  return props.streamfieldBlocks.map((block) => {
     const html =
       block.type === "paragraph"
         ? block.value
         : block.type === "code"
-          ? block.value?.code
-          : null
+        ? block.value?.code
+        : null
     return html
-      ? useHtmlParser(html)().filter((node) => typeof node !== "string")
-          .length
+      ? useHtmlParser(html)().filter((node) => typeof node !== "string").length
       : 1
   })
-  const total = sizes.reduce((sum, size) => sum + size, 0)
+})
+const blocksTotal = computed(() =>
+  blockSizes.value.reduce((sum, size) => sum + size, 0)
+)
+
+// For each streamfield block: show the adBlock slot after it? Ads go every nodesPerAd elements, but only
+// between blocks, since paragraph/code blocks render with v-html. null = no nodesPerAd, so the parent decides.
+const adAfterBlock = computed(() => {
+  const n = props.nodesPerAd
+  if (!n || !props.streamfieldBlocks) return null
   let count = 0
-  return sizes.map((size) => {
+  return blockSizes.value.map((size) => {
     const before = count
     count += size
     // the count passed a multiple of n inside this block, and more of the article follows
-    return Math.floor(count / n) > Math.floor(before / n) && count < total
+    return Math.floor(count / n) > Math.floor(before / n) && count < blocksTotal.value
   })
+})
+
+// Index of the block the donation banner follows: the block boundary closest to the middle of the article,
+// never after the last block. -1 (no banner) for short articles, where it would look out of place.
+const MIN_ELEMENTS_FOR_DONATION = 12
+const donationAfterBlock = computed(() => {
+  if (!props.article || !props.showDonation) return -1
+  if (blocksTotal.value < MIN_ELEMENTS_FOR_DONATION) return -1
+  let count = 0
+  const distances = blockSizes.value
+    .slice(0, -1)
+    .map((size) => Math.abs((count += size) - blocksTotal.value / 2))
+  return distances.indexOf(Math.min(...distances))
 })
 
 onMounted(() => {
@@ -323,6 +342,19 @@ onMounted(() => {
           :block="block"
           :class="verticalSpacingClasses"
           :id="slugify(block.value.heading)"
+        />
+
+        <!-- 1/2 way through an article body, insert the donation block
+        (props.article: home/show/series pages pass streamfieldBlocks without an article) -->
+        <streamfield-donation
+          v-if="index === donationAfterBlock"
+          @onClick="
+            trackClickEvent(
+              `story page id ${props.article.id}`,
+              'donate banner',
+              'donate button'
+            )
+          "
         />
 
         <slot

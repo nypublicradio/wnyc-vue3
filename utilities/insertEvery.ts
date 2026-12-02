@@ -1,5 +1,5 @@
 // Inserts makeInsert() after every n-th element. Strings are text nodes (e.g. "\n" between <p>s) and are not counted.
-// Never inserts after the last element, so it can't stack on EpisodeTemplate's bottom ad.
+// Never inserts after the last element, so it can't stack on the ArticleFooter ad below the body.
 export const insertEvery = <T>(
   nodes: T[],
   n: number | null,
