@@ -29,4 +29,11 @@ describe("insertEvery", () => {
       p(5), p(6), ad(), p(7),
     ])
   })
+
+  it("inserts after a block's last element when more of the article follows", () => {
+    // block ends on the 6th element overall, 9 elements in the article
+    expect(insertEvery([p(5), p(6)], 6, ad, 4, 9)).toEqual([p(5), p(6), ad()])
+    // but never after the article's last element
+    expect(insertEvery([p(5), p(6)], 6, ad, 4, 6)).toEqual([p(5), p(6)])
+  })
 })

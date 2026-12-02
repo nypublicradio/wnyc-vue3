@@ -134,12 +134,13 @@ const getCuratedListComponentProps = (
   return componentProps
 }
 
-// How many elements the paragraph/code blocks before each article.body block render,
-// so HtmlConvert keeps placing ads every nodesPerAd elements across the whole article.
-const nodeOffsets = computed(() => {
-  if (!props.nodesPerAd || !Array.isArray(streamfield)) return []
+// How many elements the paragraph/code blocks before each article.body block render (offsets),
+// and in the whole article (total), so HtmlConvert keeps placing ads every nodesPerAd elements
+// across the whole article and only skips one after the article's last element.
+const nodeCounts = computed(() => {
+  if (!props.nodesPerAd || !Array.isArray(streamfield)) return null
   let count = 0
-  return streamfield.map((block) => {
+  const offsets = streamfield.map((block) => {
     const offset = count
     const html =
       block.type === "paragraph"
@@ -155,6 +156,7 @@ const nodeOffsets = computed(() => {
     }
     return offset
   })
+  return { offsets, total: count }
 })
 
 onMounted(() => {
@@ -372,7 +374,8 @@ onMounted(() => {
           class="streamfield-paragraph"
           :key="`paragraph-${index}`"
           :nodesPerAd="props.nodesPerAd"
-          :nodeOffset="nodeOffsets[index]"
+          :nodeOffset="nodeCounts?.offsets[index]"
+          :nodeTotal="nodeCounts?.total"
         >
           <template #ad>
             <slot name="adBlock" />
@@ -401,7 +404,8 @@ onMounted(() => {
           :htmlContent="block.value.code"
           :key="`code-${index}`"
           :nodesPerAd="props.nodesPerAd"
-          :nodeOffset="nodeOffsets[index]"
+          :nodeOffset="nodeCounts?.offsets[index]"
+          :nodeTotal="nodeCounts?.total"
         >
           <template #ad>
             <slot name="adBlock" />
