@@ -52,6 +52,10 @@ const props = defineProps({
     type: Boolean,
     default: false,
   },
+  nodesPerAd: {
+    type: Number,
+    default: 6,
+  },
 })
 
 const { handleSleepTimer, sleepTimerRunning } = useSleepTimer()
@@ -203,7 +207,7 @@ onMounted(() => {
 // add item to favorites
 const handleAddToFavorites = (bucketItem) => {
   const recentlyFocused = useRecentlyFocused()
-  recentlyFocused.value = dotMenuRef.value?.$el?.querySelector('button')
+  recentlyFocused.value = dotMenuRef.value?.$el?.querySelector("button")
   // helper func for adding to favorites, also handles account prompt if not logged in
   addToFavorites2({
     item: bucketItem,
@@ -614,10 +618,10 @@ const getDotMenuItems = (bucketItem) => {
             class="mb-5"
             :article="props.episodeData"
           />
+
           <div v-else-if="props.pending" class="mb-5">
             <skeleton-text />
           </div>
-
           <!-- SEGMENTS -->
           <ol
             v-if="hasSegments && !props.pending"
@@ -662,6 +666,12 @@ const getDotMenuItems = (bucketItem) => {
             :showAd="!props.show"
           />
         </div>
+        <story-htlAd
+          layout="rectangle"
+          slotClass="htlad-wnyc_leaderboard"
+          class="my-4"
+        />
+        <div class="htlad-wnyc_leaderboard"></div>
         <div class="bottom-holder">
           <slot name="bottom" />
         </div>
