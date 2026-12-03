@@ -51,7 +51,7 @@ const sensitiveContent = useSensitiveContent()
 }
 
 .ad-wrapper.rectangle {
-  width: 300px;
-  height: 250px;
+  min-width: 300px;
+  min-height: 250px;
 }
 </style>
