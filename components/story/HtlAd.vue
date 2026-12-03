@@ -29,7 +29,6 @@ const sensitiveContent = useSensitiveContent()
   overflow: hidden;
   display: flex;
   justify-content: center;
-
   iframe {
     max-width: 100%;
   }
