@@ -3,6 +3,7 @@ import { trackClickEvent, slugify, getRouteOrLink } from "~/utilities/helpers"
 import { cmsSources } from "~/composables/globals"
 import type { StreamfieldBlock } from "../composables/types/StreamfieldBlock"
 import { useIsApp } from "~/composables/states"
+import { useHtmlParser } from "~/composables/useHtmlParser"
 // Static imports for all layout components to avoid defineAsyncComponent hydration mismatches
 import LayoutRiverThin from "~/components/layouts/river-thin.vue"
 import LayoutRiver from "~/components/layouts/river.vue"
@@ -72,11 +73,15 @@ const props = defineProps({
     type: String,
     default: "Load More",
   },
+  nodesPerAd: {
+    type: Number,
+    default: null,
+  },
 })
 
 const emit = defineEmits(["curated-list-load-more"])
 const isApp = useIsApp()
-const streamfield = props.article?.body
+const streamfield: any[] = props.article?.body
 
 const defaultLayout = "river-thin"
 const headerClasses = "mb-3"
@@ -129,6 +134,57 @@ const getCuratedListComponentProps = (
   return componentProps
 }
 
+// Top-level elements each streamfield block renders: paragraph/code blocks count their elements,
+// every other block counts as 1. Only needed for article bodies (donation banner) and ads.
+const blockSizes = computed(() => {
+  if (!props.streamfieldBlocks || (!props.article && !props.nodesPerAd))
+    return []
+  return props.streamfieldBlocks.map((block) => {
+    const html =
+      block.type === "paragraph"
+        ? block.value
+        : block.type === "code"
+        ? block.value?.code
+        : null
+    return html
+      ? useHtmlParser(html)().filter((node) => typeof node !== "string").length
+      : 1
+  })
+})
+const blocksTotal = computed(() =>
+  blockSizes.value.reduce((sum, size) => sum + size, 0)
+)
+
+// For each streamfield block: show the adBlock slot after it? Ads go every nodesPerAd elements, but only
+// between blocks, since paragraph/code blocks render with v-html. null = no nodesPerAd, so the parent decides.
+const adAfterBlock = computed(() => {
+  const n = props.nodesPerAd
+  if (!n || !props.streamfieldBlocks) return null
+  let count = 0
+  return blockSizes.value.map((size) => {
+    const before = count
+    count += size
+    // the count passed a multiple of n inside this block, and more of the article follows
+    return (
+      Math.floor(count / n) > Math.floor(before / n) &&
+      count < blocksTotal.value
+    )
+  })
+})
+
+// Index of the block the donation banner follows: the block boundary closest to the middle of the article,
+// never after the last block. -1 (no banner) for short articles, where it would look out of place.
+const MIN_ELEMENTS_FOR_DONATION = 12
+const donationAfterBlock = computed(() => {
+  if (!props.article || !props.showDonation) return -1
+  if (blocksTotal.value < MIN_ELEMENTS_FOR_DONATION) return -1
+  let count = 0
+  const distances = blockSizes.value
+    .slice(0, -1)
+    .map((size) => Math.abs((count += size) - blocksTotal.value / 2))
+  return distances.indexOf(Math.min(...distances))
+})
+
 onMounted(() => {
   // you can't have script tags in v-html
   // so we need to load the twitter embeds script manually
@@ -157,10 +213,15 @@ onMounted(() => {
         v-if="props.article?.body"
         :htmlContent="props.article?.body"
         :key="`article-body-${props.article?.id || 'default'}`"
-      />
+        :nodesPerAd="props.nodesPerAd"
+      >
+        <template #ad>
+          <slot name="adBlock" />
+        </template>
+      </HtmlConvert>
     </div>
-    <div v-else-if="streamfieldBlocks">
-      <template v-for="(block, index) in streamfieldBlocks">
+    <div v-else-if="props.streamfieldBlocks">
+      <template v-for="(block, index) in props.streamfieldBlocks">
         <!-- Streamfield Document is not ready on the back end at this time
         Keeping it here for future reference -->
         <!-- <StreamfieldDocument
@@ -287,7 +348,26 @@ onMounted(() => {
           :id="slugify(block.value.heading)"
         />
 
-        <slot name="adBlock" :block="block" :index="index" />
+        <!-- 1/2 way through an article body, insert the donation block
+        (props.article: home/show/series pages pass streamfieldBlocks without an article) -->
+        <streamfield-donation
+          v-if="index === donationAfterBlock"
+          :key="`donation-${index}`"
+          @onClick="
+            trackClickEvent(
+              `story page id ${props.article.id}`,
+              'donate banner',
+              'donate button'
+            )
+          "
+        />
+
+        <slot
+          v-if="adAfterBlock?.[index] ?? true"
+          name="adBlock"
+          :block="block"
+          :index="index"
+        />
       </template>
     </div>
     <div v-else v-for="(block, index) in streamfield" :key="`block-${index}`">
@@ -301,8 +381,8 @@ onMounted(() => {
           :object-fit="block.value.imageFit === 'fill' ? 'cover' : 'contain'"
           :ratio="
             block.value.imageFit === 'fill'
-              ? [block.value.image.width ?? 16, block.value.image.height ?? 9]
-              : [16, 9]
+              ? [block.value.image.width ?? 3, block.value.image.height ?? 2]
+              : [3, 2]
           "
           :size="{
             xxs: [317],
