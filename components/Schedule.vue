@@ -111,8 +111,9 @@ const getAllScheduleData = async () => {
 const debouncedGetAllScheduleData = useDebounceFn(getAllScheduleData, 300)
 
 const getSchedulePdfLink = () => {
+  const baseUrl = new URL(config.public.AVIARY_BASE_API).origin
   const response =
-    `${config.public.AVIARY_BASE_API}/document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
+    `${baseUrl}/document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
   return response
 }
 
@@ -142,8 +143,7 @@ const handleScheduleDownload = () => {
     "Live Page",
     "download schedule PDF"
   )
-  // need to pull this from the CMS
-  getSchedulePdfLink().then(schedulePdfLink => window.open(schedulePdfLink, "_blank"))
+  window.open(getSchedulePdfLink(), "_blank")
 }
 
 // handles the click on the show title
