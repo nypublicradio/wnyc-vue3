@@ -105,16 +105,10 @@ const getAllScheduleData = async () => {
 // Debounce the schedule data fetching to prevent rapid successive calls
 const debouncedGetAllScheduleData = useDebounceFn(getAllScheduleData, 300)
 
-const getSchedulePdfLink = async () => {
-  const response = await useFetchWrapper(
-    `${config.public.BFF_URL}/api/documents/${config.public.SCHEDULE_PDF_DOCUMENT_ID}`,
-    {
-      key: "schedule-pdf",
-    }
-  )
-  const pdfData = response.data
-  const schedulePdfLink = pdfData?.value?.meta?.downloadUrl
-  return schedulePdfLink
+const getSchedulePdfLink = () => {
+  const response =
+    `${config.public.AVIARY_BASE_API}/document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
+  return response
 }
 
 watch(currentScheduleDate, () => {
