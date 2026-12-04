@@ -161,6 +161,8 @@ jobs:
         with:
           image: ${{ env.image }}
           name: ${{ env.app_name }}
+          # the action deploys with --vm-memory 256 by default, overriding fly.toml; nginx + SSR Node thrash on that
+          memory: 1024
           secrets: |
             ENV=review
             AVIARY_BASE_API=${{ vars.AVIARY_BASE_API }}
