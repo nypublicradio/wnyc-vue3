@@ -50,7 +50,7 @@ const STATION_METADATA = {
         name: 'WQXR Holiday Channel',
         audio: 'https://stream.wqxr.org/qxr-special',
         hls: 'https://hls-live.wnyc.org/qxr-special-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wqxr_1_1.png',
+        imageLogo: 'https://assets.webstream.wnyc.org/wqxr-holiday-channel.png',
     },
 }
 
@@ -88,7 +88,10 @@ const getLivestreams = async (slug?: string | null) => {
                 const currentEpisodeSelection = getCurrentEpisodeSelectionFromSchedule(scheduleRes.data)
                 const currentEpisode = currentEpisodeSelection?.episode
 
-                if (!currentEpisode) {
+                // Out-of-date schedule: nothing airing now or coming up, so hide the station
+                const hasCurrentOrUpcoming = scheduleRes.data.some((e: any) => new Date(e.attributes.end).getTime() > Date.now())
+
+                if (!currentEpisode || !hasCurrentOrUpcoming) {
                     return null
                 }
 
