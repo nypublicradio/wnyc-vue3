@@ -41,4 +41,25 @@ describe('server/api/streams', () => {
 
         expect(streams.map((stream: any) => stream.slug)).toEqual(['wqxr'])
     })
+
+    it('orders stations by liveStationPreferencesMetadata, not by the Publisher list', async () => {
+        // a later day than the test above, so its cached 'all' response has expired
+        vi.useFakeTimers({ now: new Date('2026-12-02T19:00:00Z'), toFake: ['Date'] })
+        axiosMock.mockImplementation(async (url: string) => {
+            if (url.startsWith('https://publisher.test')) {
+                return { data: { results: [
+                    { slug: 'q2', source_tags: ['new-wnyc-app'] },
+                    { slug: 'wqxr-holiday-channel-on-wnyc', source_tags: ['new-wnyc-app'] },
+                    { slug: 'wqxr', source_tags: ['new-wnyc-app'] },
+                    { slug: 'wnyc-fm939', source_tags: ['new-wnyc-app'] },
+                ] } }
+            }
+            return { data: [episode('2026-12-02T16:00:00Z', '2026-12-02T21:00:00Z')] }
+        })
+
+        const handler = (await import('../../server/api/streams')).default
+        const streams = await handler({ query: {}, node: { res: { setHeader: vi.fn() } } } as any)
+
+        expect(streams.map((stream: any) => stream.slug)).toEqual(['wnyc-fm939', 'wqxr', 'wqxr-holiday-channel-on-wnyc', 'q2'])
+    })
 })
