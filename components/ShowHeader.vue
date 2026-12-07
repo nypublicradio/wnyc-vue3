@@ -27,7 +27,7 @@ import {
 import useSleepTimer from "~/composables/useSleepTimer"
 import useLiveStream from "~/composables/data/liveStream"
 import { useToast } from "primevue/usetoast"
-import { liveStationPreferences } from "~/composables/globals"
+import { liveStationPreferencesMetadata } from "~/composables/globals"
 const { getStationBySlugAndPlayIt } = useLiveStream()
 const props = defineProps({
   show: {
@@ -180,9 +180,9 @@ const togglePlayMostRecentEpisode = () => {
     }
   }
 }
-// handle the listen live button. grabs the station from the liveStationPreferences array and plays it. If the show is not in the array, it does nothing.
+// handle the listen live button. grabs the station from the liveStationPreferencesMetadata array and plays it. If the show is not in the array, it does nothing.
 const listenLiveNow = () => {
-  const station = liveStationPreferences.find(
+  const station = liveStationPreferencesMetadata.find(
     (station) => station.label === props.show?.title
   )
   if (station) {

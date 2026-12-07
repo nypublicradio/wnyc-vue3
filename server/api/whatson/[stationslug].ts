@@ -14,7 +14,7 @@
 
 import axios from 'axios'
 import humps from 'humps'
-import { cmsSources } from '~/composables/globals'
+import { cmsSources, liveStationPreferencesMetadata } from '~/composables/globals'
 import { getCurrentEpisodeSelectionFromSchedule } from '~/server/utils/liveSchedule'
 
 const config = useRuntimeConfig()
@@ -27,34 +27,6 @@ interface WhatsOnCacheEntry {
 const WHATSON_CACHE_TTL = 2 * 60 * 1000
 const whatsOnCache = new Map<string, WhatsOnCacheEntry>()
 
-// Station metadata mapping
-const STATION_METADATA = {
-    'wnyc-fm939': {
-        name: 'WNYC 93.9 FM',
-        audio: 'https://fm939.wnyc.org/wnycfm',
-        hls: 'https://hls-live.wnyc.org/wnycfmapp-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/static/img/app-icons/WNYC_iOS_AppIcon_29@3x.png',
-    },
-    'wqxr': {
-        name: 'WQXR 105.9 FM',
-        audio: 'https://fm1059.wqxr.org/wqxr',
-        hls: 'https://hls-live.wnyc.org/wqxrapp-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/static/img/app-icons/WQXR_iOS_AppIcon_29@3x.png',
-    },
-    'q2': {
-        name: 'New Sounds',
-        audio: 'https://q2stream.wqxr.org/q2',
-        hls: 'https://hls-live.wnyc.org/q2app-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/static/img/app-icons/Q2_iOS_AppIcon_29@3x.png',
-    },
-    'wqxr-holiday-channel-on-wnyc': {
-        name: 'WQXR Holiday Channel',
-        audio: 'https://holidaystream.wqxr.org/holiday',
-        hls: 'https://hls-live.wnyc.org/holidayapp-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/static/img/app-icons/WQXR_iOS_AppIcon_29@3x.png',
-    },
-}
-
 // Helper function to convert image URLs to a templated format for responsive images
 const templatizeImageUrl = (url: string) => {
     if (!url) return null
@@ -66,7 +38,7 @@ const templatizeImageUrl = (url: string) => {
 // Fetch the livestream data from the Schedule API
 const getLivestream = async (slug: string) => {
 	try {
-		const metadata = STATION_METADATA[slug]
+		const metadata = liveStationPreferencesMetadata.find((station) => station.slug === slug)
 		
 		if (!metadata) {
 			console.error(`No metadata found for stream ${slug}`)
@@ -94,14 +66,15 @@ const getLivestream = async (slug: string) => {
 		const formattedData = {
 			cmsSource: cmsSources.PUBLISHER,
 			slug,
-			station: metadata.name,
+			station: metadata.station,
 			audio: metadata.audio,
 			file: metadata.audio,
 			hls: metadata.hls,
-			stationImage: { template: templatizeImageUrl(metadata.imageLogo) },
-			image: primaryImage 
+			// imageLogo is already a template (or a direct URL); templatizeImageUrl would drop its path
+			stationImage: { template: metadata.imageLogo },
+			image: primaryImage
 				? { template: templatizeImageUrl(primaryImage.url) }
-				: { template: templatizeImageUrl(metadata.imageLogo) },
+				: { template: metadata.imageLogo },
 			showTitle: attrs.parentTitle || attrs.scheduleEventTitle || 'Live Stream',
 			title: attrs.parentTitle || attrs.scheduleEventTitle || 'Live Stream',
 			episodeTitle: attrs.scheduleEventTitle || null,
