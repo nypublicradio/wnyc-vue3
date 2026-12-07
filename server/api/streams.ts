@@ -206,6 +206,5 @@ export default defineEventHandler(async (event) => {
     }
 
     setLivestreamCacheHeaders(res, cacheTtl)
-    console.log('livestreamResult:', streams)
     return streams
 })
