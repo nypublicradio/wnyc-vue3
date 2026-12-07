@@ -104,7 +104,6 @@ onMounted(() => {
     </section>
 
     <LazyDonateBanner v-if="!isApp" class="mt-6" />
-    <LazySponsorBanner v-if="isApp" class="mt-6" />
   </div>
 </template>
 
