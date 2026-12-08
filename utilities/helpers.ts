@@ -31,7 +31,7 @@ import {
   cmsSources,
   mediaTypeRoutes,
   localUserProfileKey,
-  liveStationPreferences,
+  liveStationPreferencesMetadata,
 } from "~/composables/globals"
 import { updateAllLiveStreams } from "~/composables/data/liveStream"
 import axios from "axios"
@@ -1614,7 +1614,7 @@ export function stripApiSubdomain (urlString: string): string {
 
 // the CMS does not have the correct station names for WNYC and WQXR, so we need to customize them here
 export const getCustomStationLabel = (station: string): string => {
-  const stationPreference = liveStationPreferences.find(pref => pref.station === station)
+  const stationPreference = liveStationPreferencesMetadata.find(pref => pref.station === station)
   return stationPreference?.label ?? station
 }
 
@@ -1626,7 +1626,7 @@ export const initializeStationList = (stations) => {
 
   // the CMS does not have the correct station names for WNYC and WQXR, so we need to customize them here
   const getCustomStationLabelFromSlug = (station) => {
-    const stationPreference = liveStationPreferences.find(pref => pref.slug === station.slug)
+    const stationPreference = liveStationPreferencesMetadata.find(pref => pref.slug === station.slug)
     return stationPreference?.label ?? station.station
   }
 

@@ -16,28 +16,40 @@ export const appMenuOptions = [
     { icon: "StarIcon", value: "saved", slug: "/saved" },
 ]
 
-export const liveStationPreferences = [
+// Live stations in display order (nav dropdown, live page pills, schedule tabs); /api/streams only serves stations listed here
+export const liveStationPreferencesMetadata = [
     {
         slug: 'wnyc-fm939',
         station: 'WNYC 93.9 FM',
         label: 'WNYC',
+        audio: 'https://fm939.wnyc.org/wnycfm',
+        hls: 'https://hls-live.wnyc.org/wnycfmapp-hls.aac/playlist.m3u8',
+        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wnyc_2_1.png',
     },
     {
         slug: 'wqxr',
         station: 'WQXR 105.9 FM',
         label: 'WQXR',
-    },
-    {
-        slug: 'q2',
-        station: 'New Sounds',
-        label: 'New Sounds',
+        audio: 'https://stream.wqxr.org/wqxr',
+        hls: 'https://hls-live.wnyc.org/wqxr48-hls/playlist.m3u8',
+        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wqxr_1_1.png',
     },
     {
         slug: 'wqxr-holiday-channel-on-wnyc',
         station: 'WQXR Holiday Channel',
         label: 'WQXR Holiday Channel',
+        audio: 'https://stream.wqxr.org/qxr-special',
+        hls: 'https://hls-live.wnyc.org/qxr-special-hls.aac/playlist.m3u8',
+        imageLogo: 'https://assets.webstream.wnyc.org/wqxr-holiday-channel.png',
     },
-
+    {
+        slug: 'q2',
+        station: 'New Sounds',
+        label: 'New Sounds',
+        audio: 'https://q2stream.wqxr.org/q2',
+        hls: 'https://hls-live.wnyc.org/q248-hls/playlist.m3u8',
+        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/ns_showcard-newsounds-radio-1.jpg',
+    },
 ]
 
 export const NPRIMAGEDOMAINSOURCES = ["media.npr.org", "npr.brightspotcdn.com"]
