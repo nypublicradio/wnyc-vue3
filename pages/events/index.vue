@@ -183,7 +183,7 @@ useSeoMeta({
           <div class="events-rail__ad">
             <story-htlAd
               layout="rectangle"
-              slotClass="htlad-wnyc_homepage_rectangle"
+              slotClass="isApp ? 'htlad-wnyc_homepage_rectangle_app' : 'htlad-wnyc_homepage_rectangle"
               fineprint="WNYC is funded by sponsors and member donations"
             />
           </div>
