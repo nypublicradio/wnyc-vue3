@@ -106,9 +106,8 @@ const getAllScheduleData = async () => {
 const debouncedGetAllScheduleData = useDebounceFn(getAllScheduleData, 300)
 
 const getSchedulePdfLink = () => {
-  const baseUrl = new URL(config.public.AVIARY_BASE_API).origin
   const response =
-    `${baseUrl}/document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
+    `${config.public.AVIARY_BASE_API}/document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
   return response
 }
 
