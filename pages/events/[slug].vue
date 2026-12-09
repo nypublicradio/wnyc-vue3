@@ -295,7 +295,6 @@ useSocialMetaOverrides(eventData)
                 <story-htlAd
                   layout="rectangle"
                   slotClass="htlad-wnyc_event_detail_rectangle"
-                  fineprint="WNYC is funded by sponsors and member donations"
                 />
               </div>
 
