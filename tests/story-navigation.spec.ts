@@ -15,7 +15,7 @@ vi.mock('~/composables/globals', () => ({
   },
   mediaTypeRoutes: { npr_episode: '/npr/', npr_article: '/npr/' },
   localUserProfileKey: 'localUserProfile',
-  liveStationPreferences: [],
+  liveStationPreferencesMetadata: [],
 }))
 
 beforeAll(() => {

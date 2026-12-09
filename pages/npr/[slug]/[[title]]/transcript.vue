@@ -1,5 +1,9 @@
 <script setup>
-import { getNprTitle, getNprDescription, getNprImage } from "~/utilities/metadataHelpers"
+import {
+  getNprTitle,
+  getNprDescription,
+  getNprImage,
+} from "~/utilities/metadataHelpers"
 
 const route = useRoute()
 const config = useRuntimeConfig()
@@ -76,7 +80,7 @@ useSeoMeta({
 })
 if (image) {
   useSeoMeta({
-    ogImage: image
+    ogImage: image,
   })
 }
 </script>

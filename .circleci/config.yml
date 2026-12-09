@@ -298,7 +298,7 @@ executors:
           username: $DOCKERHUB_USER
           password: $DOCKERHUB_PASS
     resource_class: xlarge
-    environment: 
+    environment:
       JOBS: 2
       # skip onnxruntime-node's CUDA download on linux-x64 (unused; the v1.21.0 release asset 404s)
       ONNXRUNTIME_NODE_INSTALL_CUDA: skip

@@ -2,7 +2,7 @@
   <svg
     role="img"
     class="wqxr-logo"
-    aria-label="WQXR Logo"
+    aria-label="WQXR logo: the letters W, Q, X and R in bold capitals, followed by a musical repeat sign"
     width="72"
     height="17"
     viewBox="0 0 72 17"

@@ -17,6 +17,7 @@ import axios from 'axios'
 import humps from 'humps'
 import { useVImage } from '~/composables/useVImage'
 import { getCurrentEpisodeSelectionFromSchedule } from '~/server/utils/liveSchedule'
+import { liveStationPreferencesMetadata } from '~/composables/globals'
 
 interface LivestreamCacheEntry {
     data: any
@@ -25,34 +26,6 @@ interface LivestreamCacheEntry {
 
 const LIVESTREAM_CACHE_TTL = 2 * 60 * 1000
 const livestreamCache = new Map<string, LivestreamCacheEntry>()
-
-// Station metadata mapping
-const STATION_METADATA = {
-    'wnyc-fm939': {
-        name: 'WNYC 93.9 FM',
-        audio: 'https://fm939.wnyc.org/wnycfm',
-        hls: 'https://hls-live.wnyc.org/wnycfmapp-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wnyc_2_1.png',
-    },
-    'wqxr': {
-        name: 'WQXR 105.9 FM',
-        audio: 'https://stream.wqxr.org/wqxr',
-        hls: 'https://hls-live.wnyc.org/wqxr48-hls/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wqxr_1_1.png',
-    },
-    'q2': {
-        name: 'New Sounds',
-        audio: 'https://q2stream.wqxr.org/q2',
-        hls: 'https://hls-live.wnyc.org/q248-hls/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/ns_showcard-newsounds-radio-1.jpg',
-    },
-    'wqxr-holiday-channel-on-wnyc': {
-        name: 'WQXR Holiday Channel',
-        audio: 'https://stream.wqxr.org/qxr-special',
-        hls: 'https://hls-live.wnyc.org/qxr-special-hls.aac/playlist.m3u8',
-        imageLogo: 'https://media.wnyc.org/i/%s/%s/%s/%s/1/wqxr_1_1.png',
-    },
-}
 
 // currently a combination between the whatson API and the schedule API to populate the live stream data
 const getLivestreams = async (slug?: string | null) => {
@@ -74,7 +47,7 @@ const getLivestreams = async (slug?: string | null) => {
             const { templatizePublisherImageUrl } = useVImage()
             try {
                 const slug = stream.slug
-                const metadata = STATION_METADATA[slug]
+                const metadata = liveStationPreferencesMetadata.find((station) => station.slug === slug)
 
                 if (!metadata) {
                     return null
@@ -88,7 +61,10 @@ const getLivestreams = async (slug?: string | null) => {
                 const currentEpisodeSelection = getCurrentEpisodeSelectionFromSchedule(scheduleRes.data)
                 const currentEpisode = currentEpisodeSelection?.episode
 
-                if (!currentEpisode) {
+                // Out-of-date schedule: nothing airing now or coming up, so hide the station
+                const hasCurrentOrUpcoming = scheduleRes.data.some((e: any) => new Date(e.attributes.end).getTime() > Date.now())
+
+                if (!currentEpisode || !hasCurrentOrUpcoming) {
                     return null
                 }
 
@@ -101,7 +77,7 @@ const getLivestreams = async (slug?: string | null) => {
                 return {
                     cmsSource: 'publisher',
                     slug,
-                    station: metadata.name,
+                    station: metadata.station,
                     audio: metadata.audio,
                     file: metadata.audio,
                     hls: metadata.hls,
@@ -152,6 +128,9 @@ const getLivestreams = async (slug?: string | null) => {
             delete streamData.cacheUntilMs
             return streamData
         })
+        // liveStationPreferencesMetadata order is the display order everywhere (nav dropdown, live page pills, schedule tabs)
+        const stationOrder = liveStationPreferencesMetadata.map((station) => station.slug)
+        data.sort((a: any, b: any) => stationOrder.indexOf(a.slug) - stationOrder.indexOf(b.slug))
         const camelized = humps.camelizeKeys(data)
         // If a specific slug was requested, return the single object instead of an array
         return {
@@ -227,6 +206,5 @@ export default defineEventHandler(async (event) => {
     }
 
     setLivestreamCacheHeaders(res, cacheTtl)
-
     return streams
 })
