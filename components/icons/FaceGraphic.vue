@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="face icon"
+    aria-hidden="true"
     class="face-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 97 88"
   >
-    <title>Face Graphic</title>
     <path
       d="M55.4169 34.6749C59.2883 35.7401 62.9684 36.3616 66.809 34.8067C69.5256 33.7061 68.3383 29.2418 65.5818 30.3575C62.4403 31.6299 59.8134 31.0973 56.644 30.2257C53.776 29.4384 52.5527 33.8876 55.4169 34.6749Z"
       fill="currentColor"

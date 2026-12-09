@@ -81,6 +81,7 @@ watch(
 </script>
 <template>
   <svg
+    aria-hidden="true"
     ref="hbAnimRef"
     class="hb-anim relative w-full"
     xmlns="http://www.w3.org/2000/svg"

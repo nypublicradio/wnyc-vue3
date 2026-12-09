@@ -52,7 +52,7 @@ watch(fileSystem, (value) => {
       }
     "
   />
-  <Button v-else disabled>
+  <Button v-else disabled aria-label="downloading">
     <template #icon>
       <i class="pi pi-spin pi-spinner" aria-hidden="true"></i>
     </template>

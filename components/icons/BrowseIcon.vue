@@ -8,13 +8,11 @@ const props = defineProps({
 </script>
 <template>
   <svg
-    role="img"
-    aria-label="browse icon"
+    aria-hidden="true"
     class="browse-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Browse</title>
 
     <g v-if="!props.active">
       <path

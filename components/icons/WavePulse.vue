@@ -11,8 +11,7 @@ const ids = {
 
 <template>
   <svg
-    role="img"
-    aria-label="wave pulse icon"
+    aria-hidden="true"
     class="wave-pulse"
     xmlns="http://www.w3.org/2000/svg"
     width="203"
@@ -20,7 +19,6 @@ const ids = {
     viewBox="0 0 203 21.5"
     fill="none"
   >
-    <title>Wave Pulse</title>
     <defs>
       <linearGradient
         :id="ids.soft"

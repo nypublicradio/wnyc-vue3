@@ -1,7 +1,6 @@
 <template>
   <svg
-    role="img"
-    :aria-label="title"
+    aria-hidden="true"
     class="o-icon o-email-icon"
     viewBox="3 3 18 18"
     width="40"
@@ -10,7 +9,6 @@
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <title>{{ title }}</title>
     <path
       fill-rule="evenodd"
       clip-rule="evenodd"
@@ -28,12 +26,6 @@
 
 <script>
 export default {
-  name: 'EmailIcon',
-  props: {
-    title: {
-      type: String,
-      default: 'Email',
-    },
-  },
+  name: 'EmailIcon'
 }
 </script>

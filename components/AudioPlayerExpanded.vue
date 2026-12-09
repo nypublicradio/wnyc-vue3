@@ -398,7 +398,9 @@ const moreFromClick = async () => {
           text
           severity="secondary"
           rounded
-          aria-label="add to favorites"
+          :aria-label="
+            isFavorited ? 'remove from favorites' : 'add to favorites'
+          "
           @click="handleAddToFavorites"
           v-if="!currentEpisode.hideFavorite && !isLive"
         >

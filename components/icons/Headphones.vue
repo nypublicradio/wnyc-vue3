@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="Headphones icon"
+    aria-hidden="true"
     class="headphones-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Headphones</title>
     <path
       d="M14 22.9922C13.5975 22.9922 13.2709 22.6655 13.2709 22.263V11.4101C13.2709 11.0076 13.5975 10.6809 14 10.6809C14.4025 10.6809 14.7292 11.0076 14.7292 11.4101V22.263C14.7292 22.6655 14.4025 22.9922 14 22.9922Z"
       fill="#101012"
