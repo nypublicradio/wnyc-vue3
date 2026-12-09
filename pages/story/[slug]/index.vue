@@ -113,7 +113,7 @@ if (socialImage || image) {
           <story-htlAd
             layout="rectangle"
             slotClass="htlad-wnyc_homepage_rectangle"
-            class="my-4 flex justify-content-center"
+            class="my-4 flex flex-column justify-content-center align-items-center"
           />
         </template>
       </EpisodeTemplate>

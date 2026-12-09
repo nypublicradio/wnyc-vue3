@@ -212,6 +212,7 @@ useSocialMetaOverrides(show)
                       layout="rectangle"
                       slotClass="htlad-wnyc_show_page_rectangle"
                       fineprint="WNYC is funded by sponsors and member donations"
+                      class="my-4 flex flex-column justify-content-center align-items-center"
                     />
                   </div>
                 </template>
