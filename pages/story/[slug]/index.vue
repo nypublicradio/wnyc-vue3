@@ -44,9 +44,9 @@ const filteredTopStories = computed(() =>
 )
 
 if (storyData.value?.redirect) {
-  await navigateTo(storyData.value.location, {
-    redirectCode: storyData.value.statusCode || 301,
-    external: /^https?:\/\//.test(storyData.value.location),
+  await navigateTo(storyData.value?.location, {
+    redirectCode: storyData.value?.statusCode || 301,
+    external: /^https?:\/\//.test(storyData.value?.location),
   })
 }
 
@@ -97,13 +97,24 @@ if (socialImage || image) {
           <Breadcrumbs :items="breadcrumbs" />
         </div>
       </section>
-      <EpisodeTemplate :pending="status !== 'success'" :episodeData="storyData">
+      <EpisodeTemplate
+        :pending="status !== 'success'"
+        :episodeData="storyData"
+        :nodesPerAd="6"
+      >
         <template #end-of-content>
           <AntiFraudMessage />
         </template>
         <template #bottom>
           <Divider class="mt-8 mb-5" />
           <TopStories :articles="filteredTopStories" />
+        </template>
+        <template #adBlock>
+          <story-htlAd
+            layout="rectangle"
+            slotClass="htlad-wnyc_homepage_rectangle"
+            class="my-4 flex flex-column justify-content-center align-items-center"
+          />
         </template>
       </EpisodeTemplate>
       <BackToTopButton />

@@ -77,7 +77,6 @@ const featureSizes = computed(() => {
       <story-htlAd
         layout="rectangle"
         slotClass="htlad-wnyc_homepage_rectangle"
-        fineprint="WNYC is funded by sponsors and member donations"
       />
     </div>
     <div class="grid">
@@ -117,7 +116,6 @@ const featureSizes = computed(() => {
         <story-htlAd
           layout="rectangle"
           slotClass="htlad-wnyc_homepage_rectangle"
-          fineprint="WNYC is funded by sponsors and member donations"
         />
       </div>
       <!-- <pre class="text-xs">{{ reactiveItems }}</pre> -->

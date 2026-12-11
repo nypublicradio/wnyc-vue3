@@ -10,8 +10,12 @@ defineProps<{
   <VImage
     v-if="block.value.image"
     :src="block.value.image"
-    object-fit="contain"
-    :ratio="[16, 9]"
+    :object-fit="block.value.imageFit === 'fill' ? 'cover' : 'contain'"
+    :ratio="
+      block.value.imageFit === 'fill'
+        ? [block.value.image.width ?? 3, block.value.image.height ?? 2]
+        : [3, 2]
+    "
     :size="{
       xxs: [317],
       xs: [517],

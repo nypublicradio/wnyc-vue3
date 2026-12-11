@@ -40,7 +40,7 @@ export const useHtmlParser = (htmlString: string, options: HtmlParserOptions = {
     }
     // process the ast nodes and return a VNode
     const processNodeList = (nodes: any[]): any[] => {
-        return nodes.map(node => {
+        return nodes.flatMap(node => {
             if (node.type === 'text') {
                 return node.data
             }
@@ -128,6 +128,20 @@ export const useHtmlParser = (htmlString: string, options: HtmlParserOptions = {
                 // Skip script tags
                 if (tagName === 'script') {
                     return null
+                }
+
+                // VImage renders a <div>, which is invalid inside <p>: the browser closes the <p> early and SSR
+                // hydration mismatches. Render the images in front of the paragraph instead, as the browser would.
+                // shortcut: only direct <img> children are moved; one wrapped in <a>/<span> inside a <p> still mismatches.
+                if (tagName === 'p' && node.children) {
+                    const children = processNodeList(node.children)
+                    const images = children.filter(child => child?.type === VImage)
+                    if (images.length) {
+                        const rest = children.filter(child => child?.type !== VImage)
+                        const hasContent = rest.some(child => typeof child !== 'string' || child.trim())
+                        return hasContent ? [...images, h(tagName, attrs, rest)] : images
+                    }
+                    return h(tagName, attrs, children)
                 }
 
                 return h(tagName, attrs, node.children ? processNodeList(node.children) : null)

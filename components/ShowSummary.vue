@@ -70,10 +70,9 @@ const handleShowClick = () => {
     />
     <AntiFraudMessage v-if="props.showAntiFraudMessage" />
     <story-htlAd
-      class="hidden lg:block"
+      class="hidden my-4 lg:flex flex-column justify-content-center align-items-center"
       layout="rectangle"
       slotClass="htlad-wnyc_homepage_rectangle"
-      fineprint="WNYC is funded by sponsors and member donations"
     />
   </div>
   <div v-else class="flex flex-column gap-4">

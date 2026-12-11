@@ -1,10 +1,22 @@
 <script setup lang="ts">
-defineProps<{
-  slotClass: string
-  layout: string
-  fineprint?: string
-  fineprintClass?: string
-}>()
+const props = defineProps({
+  slotClass: {
+    type: String,
+    default: "",
+  },
+  layout: {
+    type: String,
+    default: "",
+  },
+  fineprint: {
+    type: String,
+    default: "WNYC is funded by sponsors and member donations",
+  },
+  fineprintClass: {
+    type: String,
+    default: "",
+  },
+})
 
 const sensitiveContent = useSensitiveContent()
 </script>
@@ -12,14 +24,14 @@ const sensitiveContent = useSensitiveContent()
 <template>
   <div>
     <div :class="`ad-wrapper ${sensitiveContent ? '' : layout}`">
-      <div v-if="!sensitiveContent" :class="slotClass"></div>
+      <div v-if="!sensitiveContent" :class="props.slotClass"></div>
     </div>
     <p
-      v-if="fineprint && !sensitiveContent"
-      :class="`type-fineprint text-center ${fineprintClass || ''}`"
+      v-if="props.fineprint && !sensitiveContent"
+      :class="`type-fineprint text-center ${props.fineprintClass || ''}`"
       class="mt-3"
     >
-      {{ fineprint }}
+      {{ props.fineprint }}
     </p>
   </div>
 </template>
@@ -29,7 +41,6 @@ const sensitiveContent = useSensitiveContent()
   overflow: hidden;
   display: flex;
   justify-content: center;
-  
   iframe {
     max-width: 100%;
   }
