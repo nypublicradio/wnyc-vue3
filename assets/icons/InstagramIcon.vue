@@ -1,7 +1,6 @@
 <template>
   <svg
-    role="img"
-    :aria-label="title"
+    aria-hidden="true"
     class="o-icon o-instagram-icon"
     viewBox="0 0 30 30"
     width="40"
@@ -10,7 +9,6 @@
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <title>{{ title }}</title>
 
     <circle fill="currentColor" cx="15" cy="15" r="4" />
     <path
@@ -22,12 +20,6 @@
 
 <script>
 export default {
-  name: 'InstagramIcon',
-  props: {
-    title: {
-      type: String,
-      default: 'Instagram',
-    },
-  },
+  name: 'InstagramIcon'
 }
 </script>

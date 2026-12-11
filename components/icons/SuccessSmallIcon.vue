@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="successsmall icon"
+    aria-hidden="true"
     class="successsmall-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
   >
-    <title>Success Small</title>
     <path
       d="M10 19.25C4.9 19.25 0.75 15.1 0.75 10C0.75 4.9 4.9 0.75 10 0.75C15.1 0.75 19.25 4.9 19.25 10C19.25 15.1 15.1 19.25 10 19.25ZM10 2.25C5.73 2.25 2.25 5.73 2.25 10C2.25 14.27 5.73 17.75 10 17.75C14.27 17.75 17.75 14.27 17.75 10C17.75 5.73 14.27 2.25 10 2.25Z"
       fill="currentColor"

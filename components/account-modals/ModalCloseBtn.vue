@@ -9,6 +9,7 @@ const emit = defineEmits(["clickEmit"])
       icon="pi pi-times"
       variant="text"
       severity="secondary"
+      aria-label="close"
       @click="emit('clickEmit')"
     />
   </div>

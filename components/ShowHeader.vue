@@ -291,7 +291,7 @@ const isThisShowStreaming = computed(() => {
                   :disabled="isStreamLoading"
                   class="play-btn flex-none"
                   :aria-label="
-                    isEpisodePlaying ? 'Pause button' : 'Play button'
+                    isThisShowPlaying ? 'Pause button' : 'Play button'
                   "
                   @click="togglePlayMostRecentEpisode"
                   severity="secondary"
@@ -416,7 +416,7 @@ const isThisShowStreaming = computed(() => {
             class="play-btn flex-none"
             severity="secondary"
             rounded
-            aria-label="play toggle"
+            :aria-label="isThisShowPlaying ? 'pause' : 'play'"
             tabindex="0"
             @click="togglePlayMostRecentEpisode"
           >

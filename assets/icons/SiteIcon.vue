@@ -1,7 +1,6 @@
 <template>
   <svg
-    role="img"
-    :aria-label="title"
+    aria-hidden="true"
     class="o-icon o-site-icon"
     viewBox="0 0 420 420"
     width="40"
@@ -10,7 +9,6 @@
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <title>{{ title }}</title>
     <path
       d="M210,415C97.4,415,5.6,323.7,5,211C4.4,98,95.9,5.6,208.9,5h2.1c54.4,0.3,105.5,21.6,144,60s59.8,89.5,60,143.9
 		c0.3,54.8-20.8,106.3-59.3,145.3s-89.9,60.5-144.6,60.8C210.7,415,210.3,415,210,415z M220,295.1v99.6c0.4,0,0.9,0,1.3-0.1
@@ -35,12 +33,6 @@
 
 <script>
 export default {
-  name: 'SiteIcon',
-  props: {
-    title: {
-      type: String,
-      default: 'Site',
-    },
-  },
+  name: 'SiteIcon'
 }
 </script>

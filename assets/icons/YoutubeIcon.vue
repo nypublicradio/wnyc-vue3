@@ -1,7 +1,6 @@
 <template>
   <svg
-    role="img"
-    :aria-label="title"
+    aria-hidden="true"
     class="o-icon o-youtube-icon"
     viewBox="3 3 18 18"
     width="40"
@@ -10,7 +9,6 @@
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <title>{{ title }}</title>
 
     <path
       fill-rule="evenodd"
@@ -23,12 +21,6 @@
 
 <script>
 export default {
-  name: 'YoutubeIcon',
-  props: {
-    title: {
-      type: String,
-      default: 'Youtube',
-    },
-  },
+  name: 'YoutubeIcon'
 }
 </script>

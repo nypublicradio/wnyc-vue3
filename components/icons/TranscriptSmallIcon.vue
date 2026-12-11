@@ -1,13 +1,11 @@
 <template>
   <svg
-    role="img"
-    aria-label="transcript icon"
+    aria-hidden="true"
     class="transcript-small-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 16 16"
     fill="none"
   >
-    <title>Transcript Small</title>
     <path
       d="M12.3402 11.9399H4.26016C3.79016 11.9399 3.41016 11.5999 3.41016 11.1899C3.41016 10.7799 3.79016 10.4399 4.26016 10.4399H12.3502C12.8202 10.4399 13.2002 10.7799 13.2002 11.1899C13.2002 11.5999 12.8202 11.9399 12.3502 11.9399H12.3402Z"
       fill="currentColor"

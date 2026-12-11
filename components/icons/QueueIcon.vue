@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="queue icon"
+    aria-hidden="true"
     class="queue-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Queue</title>
     <path
       d="M23.36 5.89999H4.36C3.95 5.89999 3.61 5.55999 3.61 5.14999C3.61 4.73999 3.95 4.39999 4.36 4.39999H23.36C23.77 4.39999 24.11 4.73999 24.11 5.14999C24.11 5.55999 23.77 5.89999 23.36 5.89999Z"
       fill="currentColor"
