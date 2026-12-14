@@ -1,0 +1,13 @@
+# Media: logos, splash screens, photos and station bumpers add no graph value
+# and each would cost a vision or transcription pass.
+*.png
+*.svg
+*.webp
+*.jpg
+*.jpeg
+*.gif
+*.mp3
+*.wav
+
+# Vendored ffmpeg build: its globals (setTimeout etc.) create false call edges.
+public/ffmpeg/
