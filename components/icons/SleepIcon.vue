@@ -43,14 +43,12 @@ watchEffect(() => {
 </script>
 <template>
   <svg
-    role="img"
-    aria-label="sleep icon"
+    aria-hidden="true"
     class="sleep-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
     ref="thisIcon"
   >
-    <title>Sleep</title>
 
     <g v-show="!props.active">
       <path

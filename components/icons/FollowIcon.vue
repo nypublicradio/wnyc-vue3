@@ -8,13 +8,11 @@ const props = defineProps({
 </script>
 <template>
   <svg
-    role="img"
-    :aria-label="props.active ? 'Show Followed' : 'Show Unfollowed'"
+    aria-hidden="true"
     class="follow-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Follow</title>
 
     <g v-if="!props.active">
       <path

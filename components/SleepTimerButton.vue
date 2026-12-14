@@ -46,6 +46,7 @@ const handleClick = () => {
       :label="props.label"
       :severity="props.severity"
       rounded
+      aria-label="Sleep Timer"
       @click="handleClick"
     >
       <template #icon>
@@ -53,7 +54,6 @@ const handleClick = () => {
           :active="props.isActive"
           :class="props.iconClass"
           :style="props.iconStyles"
-          aria-label="Sleep Timer"
         />
       </template>
     </Button>

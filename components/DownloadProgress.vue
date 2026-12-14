@@ -27,6 +27,9 @@ const theProgress = computed(() => {
       class="check-icon"
       v-if="theProgress === 100 || props.isDownloaded"
       :animate="animateComplete"
+      role="img"
+      aria-label="downloaded"
+      aria-hidden="false"
     />
     <div v-else class="spin-holder">
       <i class="pi pi-spin pi-spinner" aria-hidden="true"></i>

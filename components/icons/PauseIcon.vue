@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="pause icon"
+    aria-hidden="true"
     class="pause-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 9 10"
   >
-    <title>Pause</title>
     <path
       fill-rule="evenodd"
       clip-rule="evenodd"

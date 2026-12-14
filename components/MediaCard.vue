@@ -547,7 +547,7 @@ const handleEventCta = () => {
       @keypress.enter.space="handleRouteClick(true)"
       tabindex="0"
       role="button"
-      :aria-label="`${props.data?.showTitle} show details`"
+      :aria-label="props.data?.title"
       :title="props.data?.title"
     ></nuxt-link>
     <div class="holder flex flex-nogutter">
@@ -736,7 +736,9 @@ const handleEventCta = () => {
                     plain
                     rounded
                     class="flex-none z-1"
-                    aria-label="star"
+                    :aria-label="
+                      isFavorited ? 'remove from favorites' : 'add to favorites'
+                    "
                     @click="handleAddToFavorites(props.data)"
                   >
                     <template #icon>

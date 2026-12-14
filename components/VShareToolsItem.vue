@@ -205,6 +205,7 @@ const share = () => {
   <button
     v-else-if="action === 'share'"
     class="v-share-tools-item share-button"
+    :aria-label="ariaLabel"
     @click="share"
   >
     <component :is="icons[props.service]" />

@@ -90,7 +90,12 @@ const isLiveOnly = computed(() => {
     >
       <template #icon> <PlayIcon /></template>
     </Button>
-    <Button v-if="isStreamLoading" severity="secondary" rounded>
+    <Button
+      v-if="isStreamLoading"
+      severity="secondary"
+      rounded
+      aria-label="loading"
+    >
       <template #icon>
         <i
           v-if="isStreamLoading"
