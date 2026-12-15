@@ -14,7 +14,7 @@ import {
   useIsDarkMode,
 } from "~/composables/states"
 import { useDebounceFn } from "@vueuse/core"
-import { getSchedulePdfLink } from "~/server/utils/liveSchedule"
+import { useFetchWrapper } from "~/composables/useFetchWrapper"
 import {
   scheduleLocalNotification,
   getEntryTitle,
@@ -38,6 +38,7 @@ const isApp = useIsApp()
 const isDarkMode = useIsDarkMode()
 const currentEpisodeHolder = useCurrentEpisodeHolder()
 const { isMobileBreakpoint } = useBreakpoints()
+const config = useRuntimeConfig()
 
 const disabledScheduleDate = ref(null)
 onMounted(() => {
@@ -104,6 +105,12 @@ const getAllScheduleData = async () => {
 // Debounce the schedule data fetching to prevent rapid successive calls
 const debouncedGetAllScheduleData = useDebounceFn(getAllScheduleData, 300)
 
+const getSchedulePdfLink = () => {
+  const response =
+    `${config.public.AVIARY_BASE_API}document-download/?id=${config.public.SCHEDULE_PDF_DOCUMENT_ID}`
+  return response
+}
+
 watch(currentScheduleDate, () => {
   allLiveScheduleData.value.length = 0
   debouncedGetAllScheduleData()
@@ -130,7 +137,6 @@ const handleScheduleDownload = () => {
     "Live Page",
     "download schedule PDF"
   )
-  // need to pull this from the CMS
   window.open(getSchedulePdfLink(), "_blank")
 }
 

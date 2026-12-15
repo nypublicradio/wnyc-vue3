@@ -2,7 +2,7 @@
   <svg
     role="img"
     class="gothamist-logo"
-    aria-label="Gothamist"
+    aria-label="Gothamist logo: the word Gothamist in a tall, condensed serif typeface"
     width="1109"
     height="230"
     viewBox="0 0 1109 230"

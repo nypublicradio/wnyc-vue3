@@ -1,5 +1,9 @@
 <script setup>
-import { getNprTitle, getNprDescription, getNprImage } from "~/utilities/metadataHelpers"
+import {
+  getNprTitle,
+  getNprDescription,
+  getNprImage,
+} from "~/utilities/metadataHelpers"
 import { useGlobalToast } from "~/composables/states"
 
 const route = useRoute()
@@ -78,7 +82,7 @@ useSeoMeta({
 })
 if (image) {
   useSeoMeta({
-    ogImage: image
+    ogImage: image,
   })
 }
 </script>

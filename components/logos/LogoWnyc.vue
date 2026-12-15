@@ -2,7 +2,7 @@
   <svg
     role="img"
     class="wnyc-logo"
-    aria-label="WNYC Logo"
+    aria-label="WNYC logo: the letters W, N, Y and C cut out of four white blocks of staggered heights"
     width="56"
     height="23"
     viewBox="0 0 56 23"

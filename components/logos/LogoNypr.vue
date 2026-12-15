@@ -2,7 +2,7 @@
   <svg
     role="img"
     class="nypr-logo"
-    aria-label="NYPR Logo"
+    aria-label="New York Public Radio logo: the word Public in large outlined capital letters, with New York above and Radio below"
     width="75"
     height="31"
     viewBox="0 0 75 31"
