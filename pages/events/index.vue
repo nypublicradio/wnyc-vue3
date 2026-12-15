@@ -182,7 +182,6 @@ useSeoMeta({
             <story-htlAd
               layout="rectangle"
               slotClass="htlad-wnyc_homepage_rectangle"
-              fineprint="WNYC is funded by sponsors and member donations"
             />
           </div>
         </aside>

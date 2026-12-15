@@ -1,38 +1,72 @@
 <script setup lang="ts">
-defineProps<{
-  slotClass: string
-  layout: string
-  fineprint?: string
-  fineprintClass?: string
-}>()
+const props = defineProps({
+  slotClass: {
+    type: String,
+    default: "",
+  },
+  layout: {
+    type: String,
+    default: "",
+  },
+  fineprint: {
+    type: String,
+    default: "WNYC is funded by sponsors and member donations",
+  },
+  fineprintClass: {
+    type: String,
+    default: "",
+  },
+  showDivider: {
+    type: Boolean,
+    default: false,
+  },
+})
 
 const sensitiveContent = useSensitiveContent()
 </script>
 
 <template>
-  <div>
+  <div class="ad-holder" :class="props.showDivider ? 'divider' : ''">
     <div :class="`ad-wrapper ${sensitiveContent ? '' : layout}`">
-      <div v-if="!sensitiveContent" :class="slotClass"></div>
+      <div v-if="!sensitiveContent" :class="props.slotClass"></div>
     </div>
     <p
-      v-if="fineprint && !sensitiveContent"
-      :class="`type-fineprint text-center ${fineprintClass || ''}`"
+      v-if="props.fineprint && !sensitiveContent"
+      :class="`type-fineprint text-center ${props.fineprintClass || ''}`"
       class="mt-3"
     >
-      {{ fineprint }}
+      {{ props.fineprint }}
     </p>
   </div>
 </template>
 <style lang="scss">
+.ad-holder.divider {
+  &::before {
+    content: "";
+    display: block;
+    height: 0px;
+    width: 100%;
+    margin-bottom: 1rem;
+    border-top: 1px solid var(--p-divider-border-color);
+  }
+  &::after {
+    content: "";
+    display: block;
+    height: 0px;
+    width: 100%;
+    margin-top: 1rem;
+    border-bottom: 1px solid var(--p-divider-border-color);
+  }
+}
 .ad-wrapper {
   max-width: 100%;
   overflow: hidden;
   display: flex;
   justify-content: center;
-  
   iframe {
     max-width: 100%;
   }
+  /* border: 1px solid var(--p-divider-border-color); */
 }
 
 .ad-wrapper.leaderboard .htl-ad-gpt {

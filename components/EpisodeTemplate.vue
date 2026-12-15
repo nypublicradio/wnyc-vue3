@@ -52,6 +52,10 @@ const props = defineProps({
     type: Boolean,
     default: false,
   },
+  nodesPerAd: {
+    type: Number,
+    default: null,
+  },
 })
 
 const { handleSleepTimer, sleepTimerRunning } = useSleepTimer()
@@ -203,7 +207,7 @@ onMounted(() => {
 // add item to favorites
 const handleAddToFavorites = (bucketItem) => {
   const recentlyFocused = useRecentlyFocused()
-  recentlyFocused.value = dotMenuRef.value?.$el?.querySelector('button')
+  recentlyFocused.value = dotMenuRef.value?.$el?.querySelector("button")
   // helper func for adding to favorites, also handles account prompt if not logged in
   addToFavorites2({
     item: bucketItem,
@@ -613,11 +617,21 @@ const getDotMenuItems = (bucketItem) => {
             v-if="props.episodeData?.body && !props.pending"
             class="mb-5"
             :article="props.episodeData"
-          />
+            :streamfieldBlocks="
+              Array.isArray(props.episodeData?.body)
+                ? props.episodeData?.body
+                : null
+            "
+            :nodesPerAd="props.nodesPerAd"
+          >
+            <template #adBlock>
+              <slot name="adBlock" />
+            </template>
+          </v-streamfield>
+
           <div v-else-if="props.pending" class="mb-5">
             <skeleton-text />
           </div>
-
           <!-- SEGMENTS -->
           <ol
             v-if="hasSegments && !props.pending"

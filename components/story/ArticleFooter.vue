@@ -56,7 +56,9 @@ const { getUserFallBackImage } = useFallbackImages()
               :imageSize="66"
               imageFlexBasis="66px"
               class="mb-4 text-sm gap-4"
-              :imageFallbackPath="!profile.photoID ? getUserFallBackImage() : null"
+              :imageFallbackPath="
+                !profile.photoID ? getUserFallBackImage() : null
+              "
               :onStaffPage="!profile.url"
               :truncate="5"
             />
@@ -71,7 +73,6 @@ const { getUserFallBackImage } = useFallbackImages()
           <story-htlAd
             layout="rectangle"
             slotClass="htlad-wnyc_article_rectangle"
-            fineprint="WNYC is funded by sponsors and member donations"
           />
         </div>
         <div
