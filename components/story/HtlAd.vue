@@ -16,13 +16,17 @@ const props = defineProps({
     type: String,
     default: "",
   },
+  showDivider: {
+    type: Boolean,
+    default: false,
+  },
 })
 
 const sensitiveContent = useSensitiveContent()
 </script>
 
 <template>
-  <div>
+  <div class="ad-holder" :class="props.showDivider ? 'divider' : ''">
     <div :class="`ad-wrapper ${sensitiveContent ? '' : layout}`">
       <div v-if="!sensitiveContent" :class="props.slotClass"></div>
     </div>
@@ -36,6 +40,24 @@ const sensitiveContent = useSensitiveContent()
   </div>
 </template>
 <style lang="scss">
+.ad-holder.divider {
+  &::before {
+    content: "";
+    display: block;
+    height: 0px;
+    width: 100%;
+    margin-bottom: 1rem;
+    border-top: 1px solid var(--p-divider-border-color);
+  }
+  &::after {
+    content: "";
+    display: block;
+    height: 0px;
+    width: 100%;
+    margin-top: 1rem;
+    border-bottom: 1px solid var(--p-divider-border-color);
+  }
+}
 .ad-wrapper {
   max-width: 100%;
   overflow: hidden;
@@ -44,6 +66,7 @@ const sensitiveContent = useSensitiveContent()
   iframe {
     max-width: 100%;
   }
+  /* border: 1px solid var(--p-divider-border-color); */
 }
 
 .ad-wrapper.leaderboard .htl-ad-gpt {

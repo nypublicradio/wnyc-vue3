@@ -128,7 +128,7 @@ if (image) {
         <template #adBlock>
           <story-htlAd
             layout="rectangle"
-            slotClass="htlad-wnyc_homepage_rectangle"
+            slotClass="htlad-wnyc_in-content"
             class="my-4 flex flex-column justify-content-center align-items-center"
           />
         </template>
