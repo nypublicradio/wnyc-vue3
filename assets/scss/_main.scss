@@ -94,10 +94,13 @@ body {
   max-height: unset !important;
   position: relative !important;
   margin: auto;
-
+  .page {
+    min-height: 100dvh;
+  }
   main {
     padding-bottom: 160px;
   }
+
   &.background-gradient {
     background: $backgroundBlueGradient1;
     transform: none;
