@@ -34,7 +34,7 @@ export interface HeadingBlock {
 export interface ImageBlock {
   id: string
   type: "image"
-  value: { heading: string; image: Image }
+  value: { heading: string; image: Image; imageFit: string }
 }
 
 export interface ParagraphBlock {

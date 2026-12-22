@@ -288,7 +288,6 @@ useHead({
           <story-htlAd
             layout="rectangle"
             slotClass="htlad-wnyc_livepage_rectangle"
-            fineprint="WNYC is funded by sponsors and member donations"
           />
         </div>
       </div>

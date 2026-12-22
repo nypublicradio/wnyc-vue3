@@ -1,8 +1,18 @@
 <script setup>
-import { computed, ref, watch, nextTick, toRef, resolveComponent } from "vue"
+import {
+  computed,
+  ref,
+  watch,
+  nextTick,
+  toRef,
+  resolveComponent,
+  useSlots,
+} from "vue"
 import { useHtmlParser } from "~/composables/useHtmlParser"
+import { insertEvery } from "~/utilities/insertEvery"
 
 const ResolvedNuxtLink = resolveComponent("NuxtLink")
+const slots = useSlots()
 
 const props = defineProps({
   htmlContent: {
@@ -24,6 +34,10 @@ const props = defineProps({
   tagClassMap: {
     type: Object,
     default: () => ({}),
+  },
+  nodesPerAd: {
+    type: Number,
+    default: null,
   },
 })
 
@@ -111,7 +125,9 @@ const parsedNodes = computed(() => {
     NuxtLink: ResolvedNuxtLink,
   })
 
-  return renderFn
+  // render the #ad slot after every nodesPerAd top-level elements
+  if (!props.nodesPerAd || !slots.ad) return renderFn
+  return () => insertEvery(renderFn(), props.nodesPerAd, slots.ad)
 })
 
 // Watch for changes to measure width if images are present
