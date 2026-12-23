@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="read-small icon"
+    aria-hidden="true"
     class="read-small-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 14 14"
   >
-    <title>Read</title>
 
     <g clip-path="url(#clip0_5615_4274)">
       <path

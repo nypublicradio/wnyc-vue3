@@ -10,13 +10,11 @@ const props = defineProps({
 </script>
 <template>
   <svg
-    role="img"
-    aria-label="notification icon"
+    aria-hidden="true"
     class="notification-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Notification</title>
 
     <g v-if="!checkNotificationsList(props.entry)">
       <path

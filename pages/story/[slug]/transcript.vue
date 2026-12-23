@@ -277,6 +277,7 @@ if (socialImage || image) {
                   icon="pi pi-link"
                   severity="secondary"
                   link
+                  aria-label="copy link to transcript"
                   @click="handleTranscriptLinkClick"
                 />
               </div>

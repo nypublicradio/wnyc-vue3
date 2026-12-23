@@ -624,6 +624,7 @@ defineExpose({
                     v-if="props.showSkip"
                     class="media-button flex-none p-button-icon-only skip-btn flex-grow-1"
                     severity="secondary"
+                    aria-label="skip back"
                     @click="skipBack"
                     :disabled="isLiveStream"
                   >
@@ -653,6 +654,7 @@ defineExpose({
                     v-if="props.showSkip"
                     class="media-button flex-none p-button-icon-only p-button-secondary skip-btn"
                     severity="secondary"
+                    aria-label="skip ahead"
                     :disabled="isLiveStream"
                     @click="skipAhead"
                   >
@@ -786,6 +788,7 @@ defineExpose({
                     v-if="!isLiveStream"
                     class="media-button flex-none p-button-icon-only"
                     severity="secondary"
+                    aria-label="skip back"
                     @click="skipBack"
                   >
                     <slot name="skipBack"><i class="pi pi-undo"></i></slot>
@@ -814,6 +817,7 @@ defineExpose({
                     v-if="!isLiveStream"
                     class="media-button flex-none p-button-icon-only p-button-secondary"
                     severity="secondary"
+                    aria-label="skip ahead"
                     @click="skipAhead"
                   >
                     <slot name="skipAhead"><i class="pi pi-refresh"></i></slot>

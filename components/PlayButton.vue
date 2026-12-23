@@ -96,7 +96,7 @@ watch(
       :severity="props.severity"
       @click.prevent="togglePlay"
       :aria-disabled="isStreamLoading"
-      aria-label="play"
+      :aria-label="isPlaying && isEpisodePlaying ? 'pause' : 'play'"
       tabindex="0"
       :class="[{ active: isPlaying }, props.buttonClass]"
       class="flex align-items-center cursor-pointer"

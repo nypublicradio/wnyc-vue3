@@ -1,7 +1,6 @@
 <template>
   <svg
-    role="img"
-    :aria-label="title"
+    aria-hidden="true"
     class="o-icon o-twitter-icon"
     viewBox="2 2 20 20"
     width="40"
@@ -10,7 +9,6 @@
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
-    <title>{{ title }}</title>
     <path
       fill-rule="evenodd"
       clip-rule="evenodd"
@@ -22,12 +20,6 @@
 
 <script>
 export default {
-  name: 'TwitterIcon',
-  props: {
-    title: {
-      default: 'Twitter',
-      type: String,
-    },
-  },
+  name: 'TwitterIcon'
 }
 </script>

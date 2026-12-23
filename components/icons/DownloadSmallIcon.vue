@@ -1,13 +1,11 @@
 <template>
   <svg
-    role="img"
-    aria-label="download icon"
+    aria-hidden="true"
     class="download-small-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 16 16"
     fill="none"
   >
-    <title>Download Small</title>
 
     <g>
       <path

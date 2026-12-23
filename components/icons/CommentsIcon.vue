@@ -1,12 +1,10 @@
 <template>
   <svg
-    role="img"
-    aria-label="comments icon"
+    aria-hidden="true"
     class="comments-icon o-icon"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 28 28"
   >
-    <title>Comments</title>
     <path
       d="M22.98 4.5C23.81 4.5 24.48 5.17 24.48 6V17.85C24.48 18.68 23.81 19.35 22.98 19.35H15.93L15.58 19.55L9.38 23.13V19.35H5C4.17 19.35 3.5 18.68 3.5 17.85V6C3.5 5.17 4.17 4.5 5 4.5H22.98ZM22.98 3H5C3.34 3 2 4.34 2 6V17.85C2 19.51 3.34 20.85 5 20.85H7.88V23.99C7.88 24.57 8.36 24.99 8.88 24.99C9.05 24.99 9.22 24.95 9.38 24.85L16.33 20.84H22.98C24.64 20.84 25.98 19.5 25.98 17.84V6C25.98 4.34 24.64 3 22.98 3Z"
       fill="currentColor"
